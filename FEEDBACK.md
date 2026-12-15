@@ -3,7 +3,7 @@
 感謝協助檢查！這是開發中的背單字 App「哈哈背單字」TOEIC 素材（每套 100 字，雙風格圖片＋四聲音音檔含例句與對話）。目前小範圍收回饋，尚未正式發布。
 
 ## 怎麼看
-0. 先抓抽樣檢查包（Release `review-sample-30`，18.86MB，30 字含檢查表），不用下載大分卷就能審圖文音
+0. 先抓抽樣檢查包：clone 本 repo 後解壓根目錄 `review-sample-30.zip`（18.86MB，30 字含檢查表），不用下載大分卷、不用 GitHub API 就能審圖文音
 1. 想看完整一套再到 Releases 下載任一套 pack 的三份分卷，合併解壓（指令見各 Release 說明）
 2. 圖片：images/korean-webtoon/（韓漫風）、images/realistic-korean/（寫實風）
 3. 音檔：audio/<聲音>/word|example|example-extra|dialogue/
