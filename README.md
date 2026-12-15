@@ -6,7 +6,11 @@
 - `images/korean-webtoon/<word>.webp` 韓漫風配圖
 - `images/realistic-korean/<word>.webp` 寫實風配圖
 - `audio/<voice>/word/<word>.mp3` 單字發音（us-female/us-male/uk-female/uk-male）
-- `audio/<voice>/example/<word>.mp3` 例句發音
+- `audio/<voice>/example/<word>.mp3` 主例句發音
+- `audio/<voice>/example-extra/<word>-1.mp3`、`-2.mp3` 出題式例句發音（每字 2 句）
+- `audio/<voice>/dialogue/<word>-a.mp3`、`<word>-b.mp3` 對話實例發音（A/B 兩句）
+
+每 pack 共 2,600 檔：雙風格圖各 100、四聲音各 600（單字 100＋主例句 100＋例句+ 200＋對話 200）。pack 清單與分卷 SHA256 見 INDEX.md。
 
 ## 標示與授權
 - 圖片與語音為 AI 生成，例句與釋義為原創撰寫。
